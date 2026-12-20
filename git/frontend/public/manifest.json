@@ -1,0 +1,26 @@
+{
+  "name": "IVOIREPARK – Le stationnement intelligent",
+  "short_name": "IvoirePark",
+  "description": "Trouvez, réservez et payez votre place de stationnement à Bouaké et en Côte d'Ivoire.",
+  "lang": "fr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFFFFF",
+  "theme_color": "#0B2D6B",
+  "categories": ["travel", "navigation", "utilities"],
+  "icons": [
+    { "src": "/brand/ivoirepark-app-72.png", "sizes": "72x72", "type": "image/png" },
+    { "src": "/brand/ivoirepark-app-96.png", "sizes": "96x96", "type": "image/png" },
+    { "src": "/brand/ivoirepark-app-144.png", "sizes": "144x144", "type": "image/png" },
+    { "src": "/brand/ivoirepark-app-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/brand/ivoirepark-app-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/brand/ivoirepark-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/brand/ivoirepark-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Trouver une place", "url": "/parkings", "icons": [{ "src": "/brand/ivoirepark-app-96.png", "sizes": "96x96" }] },
+    { "name": "Mes réservations", "url": "/reservations", "icons": [{ "src": "/brand/ivoirepark-app-96.png", "sizes": "96x96" }] }
+  ]
+}
