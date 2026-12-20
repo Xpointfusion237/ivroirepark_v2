@@ -1,0 +1,109 @@
+{
+  "project_name": "IVOIREPARK - PWA Stationnement Côte d'Ivoire (Bouaké)",
+  "app_type": "hybrid_fullstack_pwa_french",
+  "theme_strategy": "Light clean civic trustworthy with deep navy bands and vivid Ivorian Orange/Green accents",
+  "brand_identity": {
+    "logo_path": "/brand/logo.png",
+    "tagline": "Trouvez, réservez et payez votre place de stationnement à Bouaké et partout en Côte d'Ivoire",
+    "cities": ["Bouaké (Pilote)", "Abidjan (Bientôt)", "Yamoussoukro (Bientôt)"]
+  },
+  "typography": {
+    "heading_font": "Outfit, Manrope, -apple-system, sans-serif",
+    "body_font": "Inter, DM Sans, -apple-system, sans-serif",
+    "mono_font": "JetBrains Mono, monospace",
+    "hierarchy": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight text-[#0B2D6B]",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-[#0B2D6B]",
+      "h3": "text-xl sm:text-2xl font-semibold text-[#0B2D6B]",
+      "body": "text-base leading-relaxed text-slate-700",
+      "caption": "text-xs font-medium uppercase tracking-wider text-slate-500"
+    }
+  },
+  "colors": {
+    "primary_navy": "#0B2D6B",
+    "primary_navy_dark": "#071E47",
+    "accent_orange": "#F77F00",
+    "accent_orange_hover": "#E06D00",
+    "accent_green": "#009E49",
+    "accent_green_light": "#E8F8EE",
+    "neutral_bg": "#F8FAFC",
+    "card_white": "#FFFFFF",
+    "slate_border": "#E2E8F0",
+    "text_dark": "#0F172A",
+    "text_muted": "#475569"
+  },
+  "layout_and_navigation": {
+    "navbar": "Sticky z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 px-4 sm:px-8 py-3.5 flex items-center justify-between",
+    "navbar_links": ["Accueil", "Services", "Tarifs", "Parkings & Carte", "Partenaires", "Aide"],
+    "nav_ctas": {
+      "login_btn": "outlined border-[#0B2D6B] text-[#0B2D6B] hover:bg-[#0B2D6B] hover:text-white rounded-full px-4 py-2 font-medium",
+      "register_btn": "bg-[#F77F00] text-white hover:bg-[#E06D00] rounded-full px-5 py-2 font-semibold shadow-sm",
+      "pwa_install_btn": "bg-[#009E49] text-white hover:bg-[#00853D] rounded-full px-3.5 py-1.5 text-xs font-semibold flex items-center gap-1.5"
+    }
+  },
+  "key_components": {
+    "hero_section": {
+      "headline": "Trouvez, réservez et payez votre place de stationnement à Bouaké et partout en Côte d'Ivoire",
+      "feature_pills": [
+        "Places en temps réel",
+        "Réservation en ligne",
+        "Paiement sécurisé",
+        "Borne de paiement",
+        "Carte de parking"
+      ],
+      "actions": [
+        {"label": "Trouver une place", "style": "primary_orange", "test_id": "hero-find-parking-btn"},
+        {"label": "Voir la carte", "style": "outline_navy", "test_id": "hero-view-map-btn"},
+        {"label": "Voir la vidéo", "style": "pill_watch_video", "test_id": "hero-watch-video-btn", "modal_id": "video-tour-modal"}
+      ],
+      "video_modal": "Video modal with embedded interactive teaser or video player + key benefits walkthrough of IVOIREPARK in Bouaké"
+    },
+    "realtime_map_section": {
+      "title": "Disponibilité en temps réel - Bouaké",
+      "bg": "bg-[#0B2D6B] text-white py-12 px-4 sm:px-8 rounded-3xl",
+      "map_engine": "Leaflet (react-leaflet) with Bouaké coordinates (7.6905, -5.0300), custom Green (available) and Red (full) parking markers",
+      "parkings": [
+        {"id": "pk-1", "name": "Parking Marché Central Bouaké", "total": 120, "available": 42, "rate": "300 FCFA / h", "lat": 7.6892, "lng": -5.0315},
+        {"id": "pk-2", "name": "Parking Cathédrale Sainte-Thérèse", "total": 80, "available": 18, "rate": "250 FCFA / h", "lat": 7.6930, "lng": -5.0280},
+        {"id": "pk-3", "name": "Parking Gare Routière Bouaké", "total": 150, "available": 5, "rate": "200 FCFA / h", "lat": 7.6840, "lng": -5.0380},
+        {"id": "pk-4", "name": "Parking Mairie Centrale", "total": 60, "available": 24, "rate": "300 FCFA / h", "lat": 7.6918, "lng": -5.0342}
+      ]
+    },
+    "how_it_works_steps": [
+      {"step": "1", "title": "Recherchez", "desc": "Trouvez un parking sécurisé géolocalisé à Bouaké."},
+      {"step": "2", "title": "Réservez", "desc": "Choisissez votre créneau horaire et votre véhicule."},
+      {"step": "3", "title": "Payez", "desc": "Mobile Money (Orange Money, Wave, MTN) ou Carte bancaire."},
+      {"step": "4", "title": "Stationnez", "desc": "Présentez votre QR Code ou ticket numérique à la borne."}
+    ],
+    "audience_cards": [
+      {"role": "Conducteurs", "status": "Actif", "desc": "Trouvez et réservez instantanément votre place."},
+      {"role": "Agents de voirie", "status": "En cours de développement", "desc": "Contrôle rapide des plaques et tickets sur le terrain."},
+      {"role": "Gestionnaires privés", "status": "En cours de développement", "desc": "Gestion du taux d'occupation, abonnements et recettes."},
+      {"role": "Collectivités & Mairies", "status": "En cours de développement", "desc": "Régulation urbaine, flux de circulation et rapports municipaux."}
+    ],
+    "reservation_and_payment_flow": {
+      "payment_options": ["Orange Money (Côte d'Ivoire)", "Wave Mobile Money", "MTN MoMo", "Carte bancaire (Stripe)"],
+      "digital_ticket": "QR Code modal / confirmation receipt with ticket ID, vehicle plate, duration, date, and navigation button to Bouaké parking"
+    }
+  },
+  "pwa_requirements": {
+    "manifest": "manifest.json configured with name 'IVOIREPARK', theme_color '#0B2D6B', icons",
+    "service_worker": "Offline caching enabled and install prompt banner on mobile/desktop",
+    "badge_wip": "En cours de développement badge displayed for unfinished municipal / agent sections with clean mock preview modal"
+  },
+  "media_assets": {
+    "logo": "/brand/logo.png",
+    "urban_car_parking": "https://images.pexels.com/photos/34061333/pexels-photo-34061333.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "parking_lot_overview": "https://images.pexels.com/photos/17051849/pexels-photo-17051849.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "ci_modern_cityscape": "https://images.pexels.com/photos/32407533/pexels-photo-32407533.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+  },
+  "instructions_to_main_agent": [
+    "Honor the exact visual mockup #2 with white/blue navbar, Bouaké hero with 5 green feature badges, and orange CTA buttons.",
+    "Add 'Voir la vidéo' modal in the hero section with a video presentation & feature tour of IVOIREPARK.",
+    "Implement real working reservation flow with simulated Mobile Money (Orange, Wave, MTN) and Stripe card option.",
+    "Provide interactive Leaflet Map of Bouaké with live parking spots (green = places dispo, red = saturé).",
+    "Include PWA install trigger button and digital QR parking ticket viewer in 'Mes Réservations'.",
+    "Mark unfinished/B2B areas (Espace Agents, Espace Gestionnaires, Espace Mairies) with explicit 'En cours de développement' badges as requested.",
+    "Ensure all interactive elements have explicit data-testid attributes."
+  ]
+}
